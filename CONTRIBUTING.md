@@ -3,8 +3,8 @@
 ## Build
 
 ```bash
-git clone https://github.com/AsabaLazy/Bocchi.git
-cd Bocchi
+git clone https://github.com/ASLZ-bot/bocchi.git
+cd bocchi
 ./package-extension.sh
 ```
 

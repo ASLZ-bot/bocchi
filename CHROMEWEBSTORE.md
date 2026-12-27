@@ -88,7 +88,7 @@ English
 ## Privacy Policy
 
 **Privacy Policy URL** [REQUIRED]
-https://github.com/AsabaLazy/Bocchi/blob/main/PRIVACY.md
+https://github.com/ASLZ-bot/bocchi/blob/main/PRIVACY.md
 
 *(Self-hosted or hosted on repository site before submission)*
 
@@ -103,10 +103,10 @@ https://github.com/AsabaLazy/Bocchi/blob/main/PRIVACY.md
 Bocchi Privacy Team
 
 **Contact Email** [REQUIRED]
-85784105+AsabaLazy@users.noreply.github.com
+85784105+ASLZ-bot@users.noreply.github.com
 
 **Support URL / Email** [RECOMMENDED]
-https://github.com/AsabaLazy/Bocchi/issues
+https://github.com/ASLZ-bot/bocchi/issues
 
 ## Version History
 
