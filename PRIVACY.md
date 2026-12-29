@@ -99,6 +99,6 @@ extension's release notes. The "Last updated" date will be revised.
 
 For privacy questions or support:
 
-- Email: 85784105+AsabaLazy@users.noreply.github.com
-- Issues: https://github.com/AsabaLazy/Bocchi/issues
-- Repository: https://github.com/AsabaLazy/Bocchi
+- Email: 85784105+ASLZ-bot@users.noreply.github.com
+- Issues: https://github.com/ASLZ-bot/bocchi/issues
+- Repository: https://github.com/ASLZ-bot/bocchi

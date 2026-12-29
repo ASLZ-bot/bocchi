@@ -4,7 +4,7 @@ Privacy-first browser extension for fingerprint protection, WebRTC leak preventi
 
 ## Install
 
-1. [Build from source](CONTRIBUTING.md#build), or download and unzip `bocchi-v*.zip` from [Releases](https://github.com/AsabaLazy/Bocchi/releases) when a release is published.
+1. [Build from source](CONTRIBUTING.md#build), or download and unzip `bocchi-v*.zip` from [Releases](https://github.com/ASLZ-bot/bocchi/releases) when a release is published.
 2. Open `chrome://extensions/` and enable **Developer mode**.
 3. Click **Load unpacked** and select the repository folder or the unzipped release folder.
 
@@ -16,11 +16,11 @@ Processing stays local. Language and geolocation spoofing are off by default, We
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md), or the [Releases](https://github.com/AsabaLazy/Bocchi/releases) page.
+See [CHANGELOG.md](CHANGELOG.md), or the [Releases](https://github.com/ASLZ-bot/bocchi/releases) page.
 
 ## Issues
 
-Report extension bugs and feature requests in [Issues](https://github.com/AsabaLazy/Bocchi/issues).
+Report extension bugs and feature requests in [Issues](https://github.com/ASLZ-bot/bocchi/issues).
 
 ## FAQ
 
